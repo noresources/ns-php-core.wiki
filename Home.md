@@ -11,7 +11,7 @@ composer require noresources/ns-php-core ~2.0
 
 * Containers
 	* <code>[Container manipulation utility](Container)</code>
-	* <code>[DataTree]</code>. A key-value tree container
+	* <code>[DataTree](DataTree)</code>. A key-value tree container
 	* <code>[Stack](NoreSources/Stack)</code> implementation.
 * Type manipulation
 	* [Type representation interfaces](TypeRepresentation). A set of interfaces to provide a generic API to get the [integer](NoreSources/IntegerRepresentation), [float](NoreSources/FloatRepresentation), [boolean](NoreSources/BooleanRepresentation) and [array](NoreSources/ArrayRepresentation) representation of an object.
