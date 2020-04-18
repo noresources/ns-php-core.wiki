@@ -4,7 +4,7 @@ A set of interfaces to provide a generic API to get the
 <code>[string](NoreSources/StringRepresentation)</code>, 
 <code>[integer](NoreSources/IntegerRepresentation)</code>, 
 <code>[float](NoreSources/FloatRepresentation)</code>, 
-<code>[boolean](NoreSources/BooleanRepresentation</code>) 
+<code>[boolean](NoreSources/BooleanRepresentation)</code> 
 and <code>[array](NoreSources/ArrayRepresentation)</code> representation of an object.
 
 ## Example

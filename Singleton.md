@@ -1,4 +1,4 @@
-# Singleton pattern utilities
+# Singleton pattern trait
 
 The <code>[SingletonTrait](NoreSources/SingletonTrait)</code> trait adds a static, unique instance of the owning class.
 
