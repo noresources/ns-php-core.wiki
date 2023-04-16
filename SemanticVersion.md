@@ -4,6 +4,8 @@ The <code>[SemanticVersion](NoreSources/SemanticVersion)</code> class allow to p
 
 ## Example
 
+### Conversions
+
 ```php
 $sv = new SemanticVersion ('1.2.3-alpha+20180714');
 echo ($sv->major); // "1"
@@ -15,3 +17,12 @@ $higher = new SemanticVersion ("2.1.0");
 echo (SemanticVersion::compareVersion ($sv, $higher)); // a value < 0
 ``` 
 
+### Comparison
+
+``` php
+$a = new SemanticVersion ('1.0.0')
+$b = new SemanticVersion ('1.0.0-alpha.2')
+$c = $a->compare ($b); // > 0
+// Or
+$c = SemanticVersion::compareVersions (10000, '1.0.0-alpha.1');
+``` 

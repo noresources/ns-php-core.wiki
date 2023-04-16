@@ -1,6 +1,6 @@
 # DataTree container
 
-The <code>[DataTree](NoreSources/DataTree)</code> class implements a key-value tree container.
+The <code>[DataTree](NoreSources/Type/DataTree)</code> class implements a key-value tree container.
 
 ## Examples
 
